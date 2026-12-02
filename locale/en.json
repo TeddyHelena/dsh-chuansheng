@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Realtime voice (StepFun)",
+    "description": "Adds a talk button under the composer: the browser records, StepFun ASR transcribes, the text goes into the current session for Helena to answer, and StepFun TTS plays the reply. The loop is turn-based, not full duplex, because the answer comes from the DSH agent rather than a third-party voice model. Requires a StepFun API key (STEPFUN_API_KEY or ~/.dsh/secrets/stepfun.json). Audio moves only between this machine and StepFun; disabling the plugin removes the button and its route."
+  }
+}

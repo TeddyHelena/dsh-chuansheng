@@ -1,0 +1,43 @@
+{
+  "name": "@local/dsh-stepvoice",
+  "version": "0.6.10",
+  "private": true,
+  "type": "module",
+  "description": "半实时语音：阶跃星辰 ASR/TTS + DSH 会话本体，说出去的话由 Helena 回答。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "build-client.mjs",
+    "src"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "scripts": {
+    "build": "node build-client.mjs",
+    "prepack": "node build-client.mjs"
+  }
+}

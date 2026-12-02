@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "实时语音（阶跃）",
+    "description": "对话输入框下方加一个「按住说话」按钮：浏览器录音 → 阶跃星辰 ASR 转文字 → 送进当前会话由 Helena 回答 → 阶跃 TTS 回放。链路是半实时（一句一答，不是全双工），因为说话的是 DSH 里的我，不是第三方语音模型。需要 StepFun API Key（环境变量 STEPFUN_API_KEY 或 ~/.dsh/secrets/stepfun.json）。音频只在本机与阶跃之间传输；停用插件即移除按钮和接口。"
+  }
+}

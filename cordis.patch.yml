@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-stepvoice
+      name: '@local/dsh-stepvoice'
+      config: {}
